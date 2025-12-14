@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+@media (max-width: 480px) {
+    .calculator {
+        padding: 15px;
+    }
+
+    input {
+        width: 260px;
+        font-size: 30px;
+    }
+
+    button {
+        width: 50px;
+        height: 50px;
+        font-size: 18px;
+        margin: 8px;
+    }
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #2f3c48; /* Dark background like image */
+}
+
+.calculator{
+    border: none;
+    padding: 20px;
+    border-radius: 16px;
+    background: #3b4954; /* Calculator box color */
+    box-shadow: 0px 3px 15px rgba(0, 0, 0, 0.5);
+}
+
+input{
+    width: 320px;
+    border: none;
+    padding: 24px;
+    margin: 10px;
+    background: #d7d9db; /* Light grey display like image */
+    font-size: 40px;
+    text-align: right;
+    border-radius: 8px;
+    color: #000000; /* Dark text */
+}
+
+button{
+    border: none;
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    border-radius: 10px; /* Slightly square like image */
+    background: #b0bac3; /* Default light grey button */
+    color: #000;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0px 3px 5px rgba(0,0,0,0.2);
+}
+
+.operator{
+    background: #f7d348; /* Yellow buttons for operators */
+    color: #000;
+}
+
+.equalBtn{
+    background: #f76c3c; /* Orange-red like image */
+    color: white;
+}
+input::placeholder{
+    color: #ffffff;
+}
+
+button:hover {
+    transform: scale(1.1);
+    transition: 0.2s;
+}
+button:active {
+    transform: scale(0.9);
+}
+.light-mode {
+    background: linear-gradient(45deg, #ffffff, #d1d1d1);
+}
+
+.light-mode input {
+    color: black;
+}
+
+.light-mode button {
+    color: black;
+    box-shadow: -8px -8px 15px rgba(0, 0, 0, 0.1);
+}
+.toggle-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  border: none;
+  padding: 10px 15px;
+  font-size: 20px;
+  border-radius: 50%;
+  background: #ffffff22;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0px 0px 10px rgba(255,255,255,0.3);
+}
